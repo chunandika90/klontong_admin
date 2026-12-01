@@ -8,6 +8,14 @@ Indonesian README: [README.id.md](README.id.md). Design notes: [ARCHITECTURE.md]
 
 ![Dashboard](docs/screenshots/02-dashboard.png)
 
+## At a glance
+
+- **What it is:** Product admin for a small grocery shop: stock overview, product CRUD, archive and restore.
+- **Stack:** Nuxt 3, Vue 3, Pinia, Tailwind CSS, NestJS 10, TypeORM, PostgreSQL 15, Docker, GitHub Actions.
+- **My role:** Built alone as a full-stack technical test: design, backend, frontend, Docker setup, UAT checklist.
+- **How it was built:** 3 of 5 commits were made with Claude Code (Anthropic's AI coding agent) and carry its co-author tag. I set the requirements, then reviewed, tested and shipped each change.
+- **Period:** Jun – Nov 2026.
+
 ## The problem
 
 A toko klontong usually tracks products in a notebook or a spreadsheet. Once it sells online, it needs one list of products with a unique SKU, price, stock, weight and dimensions (for shipping), a photo, and an on/off switch for what is for sale. Staff who are not technical need to find a product fast, fix a price, and see what is running low.
