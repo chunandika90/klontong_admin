@@ -13,7 +13,7 @@ Indonesian README: [README.id.md](README.id.md). Design notes: [ARCHITECTURE.md]
 - **What it is:** Product admin for a small grocery shop: stock overview, product CRUD, archive and restore.
 - **Stack:** Nuxt 3, Vue 3, Pinia, Tailwind CSS, NestJS 10, TypeORM, PostgreSQL 15, Docker, GitHub Actions.
 - **My role:** Built alone as a full-stack technical test: design, backend, frontend, Docker setup, UAT checklist.
-- **How it was built:** 3 of 5 commits were made with Claude Code (Anthropic's AI coding agent) and carry its co-author tag. I set the requirements, then reviewed, tested and shipped each change.
+- **How it was built:** 3 of the 5 commits made before the 1 Dec 2026 README update were made with Claude Code (Anthropic's AI coding agent) and carry its co-author tag. I set the requirements, then reviewed, tested and shipped each change.
 - **Period:** Jun – Nov 2026.
 
 ## The problem
