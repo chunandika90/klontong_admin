@@ -37,3 +37,6 @@ pgdata/
 
 # TypeScript cache
 *.tsbuildinfo
+
+# Test coverage output (npm run test:cov)
+coverage/
